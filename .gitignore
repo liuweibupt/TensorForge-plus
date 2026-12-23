@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.bsp/
+.metals/
+.idea/
+out/
+generated/
+build/
+*.vcd
+*.fst
+*.vvp
+.DS_Store
+
+# Include the released measurement tables even under a global data ignore rule.
+!/screening/data/
+!/screening/data/**/*.csv

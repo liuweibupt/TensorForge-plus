@@ -1,0 +1,7 @@
+epsilon_pct,contract_count,certified_uuuu_count,certified_ffff_count,certified_dddd_count,ambiguous_count
+0.0,30,25,5,0,0
+0.1,30,25,4,0,1
+0.25,30,25,3,0,2
+0.5,30,24,1,0,5
+1.0,30,21,0,0,9
+2.0,30,15,0,0,15

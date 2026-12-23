@@ -1,0 +1,7 @@
+point,candidate_id,realization,bits_per_cycle,interleave_lanes,cycles_per_operation,accepted_rate,latency,input_bits,area_um2,setup_slack_ns,hold_slack_ns,input_slack_ns,output_slack_ns,timing_pass,vectorless_mw,clock_gating_elements,gated_registers,total_registers,technology,corner,clock_mhz
+alt1_l8,,transpose,1,8,8,1,16,256,13393.758067,0.000111,0.009971,0.694887,0.710403,1,6.4515,125,3940,3940,22nm_ULP,tt0p9v25c,800
+alt2_l4,,transpose,2,4,4,1,12,256,10569.888051,0.000106,0.009971,0.812676,0.853995,1,6.6173,93,2908,2908,22nm_ULP,tt0p9v25c,800
+alt4_l2,,transpose,4,2,2,1,10,256,9101.554048,0.000344,0.009971,0.673582,0.673582,1,6.7814,77,2392,2392,22nm_ULP,tt0p9v25c,800
+alt1_l8,,transpose,1,8,8,1,16,256,13555.458068,0.000418,0.009971,0.154192,0.169623,1,11.3063,125,3940,3940,22nm_ULP,tt0p9v25c,1410
+alt2_l4,,transpose,2,4,4,1,12,256,10726.394053,0.000418,0.009971,0.273985,0.313215,1,11.6103,93,2908,2908,22nm_ULP,tt0p9v25c,1410
+alt4_l2,,transpose,4,2,2,1,10,256,9249.044050,0.000169,0.009971,0.132802,0.132802,1,11.88,77,2392,2392,22nm_ULP,tt0p9v25c,1410

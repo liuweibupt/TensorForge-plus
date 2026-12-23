@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TensorForge+ · Design space explorer</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap mast">
+      <strong><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true">
+        <path fill="#117872" d="M1 10 18 1l17 9-17 9Z"/>
+        <path fill="#162f4a" d="M1 13l15.5 8.3V35L1 26.6Z"/>
+        <path fill="#e2683d" d="M35 13l-15.5 8.3V35L35 26.6Z"/>
+      </svg>TensorForge<span>+</span></strong>
+      <a href="https://github.com/liuweibupt/TensorForge">ICCAD 2026 baseline ↗</a>
+    </div>
+    <div class="wrap">
+      <h1>Tensor core design space</h1>
+      <p>Explore how sharing, activity, input assembly and operand delivery affect area and power at 22 nm.</p>
+      <nav aria-label="Studies">
+        <a href="#binding">Stage binding</a><a href="#screening">Pareto screening</a>
+        <a href="#buffers">Input buffers</a><a href="#delivery">Operand delivery</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>Enable JavaScript to interact with the measurements.</noscript>
+    <div id="controls"></div>
+    <div id="results" aria-live="polite"></div>
+    <details>
+      <summary>Paper figures</summary>
+      <div id="figures"></div>
+    </details>
+  </main>
+  <footer class="wrap">TensorForge+ &nbsp; / &nbsp; Component-aware design space exploration of multi-precision tensor cores</footer>
+</body>
+</html>
